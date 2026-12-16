@@ -1,4 +1,15 @@
 # Software-for-Batch-Downloading-Images-Using-Excel
+
+This software for batch-downloading images from Excel consists of just two files: an `.exe` file and a `.cs` file.
+
+Following the layout shown in the screenshot—with filenames in column A and images in column B—you can export the images row by row to a folder of your choice. I have developed this small Windows utility and verified it using a sample spreadsheet.
+
+Save your Excel workbook as an `.xlsx` or `.xlsm` file. Keep the header row in row 1, and enter the filenames and images starting from row 2.
+Double-click the `.exe` file, then select your Excel file, the specific worksheet, and the destination folder.
+Click "Export Images." If both images are in PNG format, the two rows shown in your screenshot will be saved as `USAN1125924.png` and `USAN1125925.png`. The tool preserves the original image format stored in the workbook. If a filename conflict occurs, the tool will automatically append `_2`, `_3`, etc., and list any skipped rows within the application window.
+Regarding image placement: Images embedded directly within cells can be exported as-is. For floating images, the tool associates them with the cell containing their top-left corner; therefore, please ensure the top-left corner of each image is positioned within column B of the corresponding row. If column B contains a URL or an `=IMAGE()` web formula, the tool will download the image from that link.
+
+
 使用Excel批量下载图片软件，就俩个文件一个.exe文件，另一个是.cs文件
 
 按截图的排法，A 列填文件名，B 列放图片，就能把图片按行导出到你选的文件夹。
